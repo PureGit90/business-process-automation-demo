@@ -1,0 +1,22 @@
+{
+  "company_name": "Meridian Advisory Group",
+  "industry": "Executive Advisory",
+  "team_size": 24,
+  "tools": {
+    "project_management": "Asana",
+    "crm": "GoHighLevel",
+    "identity": "1Password",
+    "workspace": "Google Workspace",
+    "docs": "Notion"
+  },
+  "departments": ["Leadership", "Client Success", "Research", "Operations"],
+  "sample_hire": {
+    "name": "Sofia Reyes",
+    "role": "Client Success Manager",
+    "department": "Client Success",
+    "manager": "David Chen",
+    "start_date": "2026-07-14",
+    "employment_type": "Full-time",
+    "location": "Remote (US)"
+  }
+}
